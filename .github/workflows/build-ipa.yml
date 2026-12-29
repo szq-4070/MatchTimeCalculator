@@ -1,0 +1,118 @@
+name: Build Ad Hoc IPA
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build:
+    name: Archive and Export
+    runs-on: macos-15
+
+    env:
+      PROJECT: MatchTimeCalculator.xcodeproj
+      SCHEME: MatchTimeCalculator
+      ARCHIVE_PATH: build/MatchTimeCalculator.xcarchive
+      EXPORT_PATH: build/export
+      HAS_APPSTORE_KEY: ${{ secrets.APPSTORE_CONNECT_KEY_ID != '' }}
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Prepare App Store Connect Key
+        if: env.HAS_APPSTORE_KEY == 'true'
+        env:
+          APPSTORE_CONNECT_KEY_ID: ${{ secrets.APPSTORE_CONNECT_KEY_ID }}
+          APPSTORE_CONNECT_ISSUER_ID: ${{ secrets.APPSTORE_CONNECT_ISSUER_ID }}
+          APPSTORE_CONNECT_PRIVATE_KEY: ${{ secrets.APPSTORE_CONNECT_PRIVATE_KEY }}
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/appstore-connect"
+          printf '%s' "$APPSTORE_CONNECT_PRIVATE_KEY" > "$RUNNER_TEMP/appstore-connect/AuthKey_$APPSTORE_CONNECT_KEY_ID.p8"
+          chmod 600 "$RUNNER_TEMP/appstore-connect/AuthKey_$APPSTORE_CONNECT_KEY_ID.p8"
+
+      - name: Build Archive
+        env:
+          TEAM_ID: ${{ secrets.TEAM_ID }}
+          APPSTORE_CONNECT_KEY_ID: ${{ secrets.APPSTORE_CONNECT_KEY_ID }}
+          APPSTORE_CONNECT_ISSUER_ID: ${{ secrets.APPSTORE_CONNECT_ISSUER_ID }}
+        run: |
+          set -euo pipefail
+
+          AUTH_ARGS=()
+          if [ -n "${APPSTORE_CONNECT_KEY_ID}" ]; then
+            AUTH_ARGS=(
+              -authenticationKeyPath "$RUNNER_TEMP/appstore-connect/AuthKey_${APPSTORE_CONNECT_KEY_ID}.p8"
+              -authenticationKeyID "$APPSTORE_CONNECT_KEY_ID"
+              -authenticationKeyIssuerID "$APPSTORE_CONNECT_ISSUER_ID"
+            )
+          fi
+
+          xcodebuild \
+            -project "$PROJECT" \
+            -scheme "$SCHEME" \
+            -configuration Release \
+            -destination generic/platform=iOS \
+            -archivePath "$ARCHIVE_PATH" \
+            -allowProvisioningUpdates \
+            DEVELOPMENT_TEAM="$TEAM_ID" \
+            CODE_SIGN_STYLE=Automatic \
+            CODE_SIGN_IDENTITY="Apple Development" \
+            "${AUTH_ARGS[@]}" \
+            archive
+
+      - name: Create Export Options
+        env:
+          TEAM_ID: ${{ secrets.TEAM_ID }}
+        run: |
+          set -euo pipefail
+          mkdir -p "$EXPORT_PATH"
+          cat > ExportOptions.plist <<EOF
+          <?xml version="1.0" encoding="UTF-8"?>
+          <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+          <plist version="1.0">
+          <dict>
+              <key>method</key>
+              <string>ad-hoc</string>
+              <key>signingStyle</key>
+              <string>automatic</string>
+              <key>teamID</key>
+              <string>$TEAM_ID</string>
+              <key>stripSwiftSymbols</key>
+              <true/>
+              <key>thinning</key>
+              <string>&lt;none&gt;</string>
+          </dict>
+          </plist>
+          EOF
+
+      - name: Export IPA
+        env:
+          APPSTORE_CONNECT_KEY_ID: ${{ secrets.APPSTORE_CONNECT_KEY_ID }}
+          APPSTORE_CONNECT_ISSUER_ID: ${{ secrets.APPSTORE_CONNECT_ISSUER_ID }}
+        run: |
+          set -euo pipefail
+
+          AUTH_ARGS=()
+          if [ -n "${APPSTORE_CONNECT_KEY_ID}" ]; then
+            AUTH_ARGS=(
+              -authenticationKeyPath "$RUNNER_TEMP/appstore-connect/AuthKey_${APPSTORE_CONNECT_KEY_ID}.p8"
+              -authenticationKeyID "$APPSTORE_CONNECT_KEY_ID"
+              -authenticationKeyIssuerID "$APPSTORE_CONNECT_ISSUER_ID"
+            )
+          fi
+
+          xcodebuild \
+            -exportArchive \
+            -archivePath "$ARCHIVE_PATH" \
+            -exportPath "$EXPORT_PATH" \
+            -exportOptionsPlist ExportOptions.plist \
+            -allowProvisioningUpdates \
+            "${AUTH_ARGS[@]}"
+
+      - name: Upload IPA
+        uses: actions/upload-artifact@v4
+        with:
+          name: MatchTimeCalculator-IPA
+          path: ${{ env.EXPORT_PATH }}/*.ipa
+          if-no-files-found: error

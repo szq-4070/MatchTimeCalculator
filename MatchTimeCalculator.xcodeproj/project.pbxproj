@@ -1,0 +1,581 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		BC0000000000000000000029 /* MatchTimeCalculatorApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC0000000000000000000028 /* MatchTimeCalculatorApp.swift */; };
+		BC000000000000000000002B /* AppSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC000000000000000000002A /* AppSettings.swift */; };
+		BC000000000000000000002D /* MatchTemplate.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC000000000000000000002C /* MatchTemplate.swift */; };
+		BC000000000000000000002F /* MatchRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC000000000000000000002E /* MatchRecord.swift */; };
+		BC0000000000000000000031 /* ScoreEvent.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC0000000000000000000030 /* ScoreEvent.swift */; };
+		BC0000000000000000000033 /* MatchController.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC0000000000000000000032 /* MatchController.swift */; };
+		BC0000000000000000000035 /* HapticService.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC0000000000000000000034 /* HapticService.swift */; };
+		BC0000000000000000000037 /* LiveActivityService.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC0000000000000000000036 /* LiveActivityService.swift */; };
+		BC0000000000000000000039 /* NotificationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC0000000000000000000038 /* NotificationService.swift */; };
+		BC000000000000000000003B /* CSVExportService.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC000000000000000000003A /* CSVExportService.swift */; };
+		BC000000000000000000003D /* AppTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC000000000000000000003C /* AppTheme.swift */; };
+		BC000000000000000000003F /* ThemeManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC000000000000000000003E /* ThemeManager.swift */; };
+		BC0000000000000000000041 /* MotionManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC0000000000000000000040 /* MotionManager.swift */; };
+		BC0000000000000000000043 /* MatchViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC0000000000000000000042 /* MatchViewModel.swift */; };
+		BC0000000000000000000045 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC0000000000000000000044 /* RootView.swift */; };
+		BC0000000000000000000047 /* MainMatchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC0000000000000000000046 /* MainMatchView.swift */; };
+		BC0000000000000000000049 /* TimerDashboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC0000000000000000000048 /* TimerDashboardView.swift */; };
+		BC000000000000000000004B /* ScoreboardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC000000000000000000004A /* ScoreboardView.swift */; };
+		BC000000000000000000004D /* RoundSelectorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC000000000000000000004C /* RoundSelectorView.swift */; };
+		BC000000000000000000004F /* TimeInputPadView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC000000000000000000004E /* TimeInputPadView.swift */; };
+		BC0000000000000000000051 /* TemplatePickerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC0000000000000000000050 /* TemplatePickerView.swift */; };
+		BC0000000000000000000053 /* LargeDisplayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC0000000000000000000052 /* LargeDisplayView.swift */; };
+		BC0000000000000000000055 /* HistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC0000000000000000000054 /* HistoryView.swift */; };
+		BC0000000000000000000057 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC0000000000000000000056 /* SettingsView.swift */; };
+		BC0000000000000000000059 /* VisualComponents.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC0000000000000000000058 /* VisualComponents.swift */; };
+		BC000000000000000000005B /* ShareSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC000000000000000000005A /* ShareSheet.swift */; };
+		BC000000000000000000005D /* MatchActivityAttributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC000000000000000000005C /* MatchActivityAttributes.swift */; };
+		BC000000000000000000005E /* MatchActivityAttributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC000000000000000000005C /* MatchActivityAttributes.swift */; };
+		BC0000000000000000000060 /* MatchTimeCalculatorWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = BC000000000000000000005F /* MatchTimeCalculatorWidget.swift */; };
+		BC000000000000000000001E /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = BC000000000000000000001D /* Assets.xcassets */; };
+		BC0000000000000000000061 /* MatchTimeCalculatorWidget.appex in Embed PlugIns */ = {isa = PBXBuildFile; fileRef = BC0000000000000000000011 /* MatchTimeCalculatorWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		BC0000000000000000000008 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BC0000000000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = BC0000000000000000000012;
+			remoteInfo = MatchTimeCalculatorWidget;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		BC0000000000000000000028 /* MatchTimeCalculatorApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MatchTimeCalculatorApp.swift; sourceTree = "<group>"; };
+		BC000000000000000000002A /* AppSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppSettings.swift; sourceTree = "<group>"; };
+		BC000000000000000000002C /* MatchTemplate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MatchTemplate.swift; sourceTree = "<group>"; };
+		BC000000000000000000002E /* MatchRecord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MatchRecord.swift; sourceTree = "<group>"; };
+		BC0000000000000000000030 /* ScoreEvent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScoreEvent.swift; sourceTree = "<group>"; };
+		BC0000000000000000000032 /* MatchController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MatchController.swift; sourceTree = "<group>"; };
+		BC0000000000000000000034 /* HapticService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HapticService.swift; sourceTree = "<group>"; };
+		BC0000000000000000000036 /* LiveActivityService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiveActivityService.swift; sourceTree = "<group>"; };
+		BC0000000000000000000038 /* NotificationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationService.swift; sourceTree = "<group>"; };
+		BC000000000000000000003A /* CSVExportService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CSVExportService.swift; sourceTree = "<group>"; };
+		BC000000000000000000003C /* AppTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppTheme.swift; sourceTree = "<group>"; };
+		BC000000000000000000003E /* ThemeManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThemeManager.swift; sourceTree = "<group>"; };
+		BC0000000000000000000040 /* MotionManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MotionManager.swift; sourceTree = "<group>"; };
+		BC0000000000000000000042 /* MatchViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MatchViewModel.swift; sourceTree = "<group>"; };
+		BC0000000000000000000044 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		BC0000000000000000000046 /* MainMatchView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainMatchView.swift; sourceTree = "<group>"; };
+		BC0000000000000000000048 /* TimerDashboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimerDashboardView.swift; sourceTree = "<group>"; };
+		BC000000000000000000004A /* ScoreboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScoreboardView.swift; sourceTree = "<group>"; };
+		BC000000000000000000004C /* RoundSelectorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RoundSelectorView.swift; sourceTree = "<group>"; };
+		BC000000000000000000004E /* TimeInputPadView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TimeInputPadView.swift; sourceTree = "<group>"; };
+		BC0000000000000000000050 /* TemplatePickerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TemplatePickerView.swift; sourceTree = "<group>"; };
+		BC0000000000000000000052 /* LargeDisplayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LargeDisplayView.swift; sourceTree = "<group>"; };
+		BC0000000000000000000054 /* HistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryView.swift; sourceTree = "<group>"; };
+		BC0000000000000000000056 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		BC0000000000000000000058 /* VisualComponents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VisualComponents.swift; sourceTree = "<group>"; };
+		BC000000000000000000005A /* ShareSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShareSheet.swift; sourceTree = "<group>"; };
+		BC000000000000000000005C /* MatchActivityAttributes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MatchActivityAttributes.swift; sourceTree = "<group>"; };
+		BC000000000000000000005F /* MatchTimeCalculatorWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MatchTimeCalculatorWidget.swift; sourceTree = "<group>"; };
+		BC000000000000000000001D /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		BC000000000000000000001F /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		BC0000000000000000000020 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		BC0000000000000000000005 /* MatchTimeCalculator.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MatchTimeCalculator.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		BC0000000000000000000011 /* MatchTimeCalculatorWidget.appex */ = {isa = PBXFileReference; explicitFileType = wrapper.app-extension; includeInIndex = 0; path = MatchTimeCalculatorWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		BC000000000000000000000B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BC0000000000000000000015 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		BC0000000000000000000002 = {
+			isa = PBXGroup;
+			children = (
+				BC0000000000000000000004 /* MatchTimeCalculator */,
+				BC000000000000000000001C /* Shared */,
+				BC0000000000000000000010 /* MatchTimeCalculatorWidget */,
+				BC0000000000000000000003 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		BC0000000000000000000003 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				BC0000000000000000000005 /* MatchTimeCalculator.app */,
+				BC0000000000000000000011 /* MatchTimeCalculatorWidget.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		BC0000000000000000000004 /* MatchTimeCalculator */ = {
+			isa = PBXGroup;
+			children = (
+				BC0000000000000000000021,
+				BC0000000000000000000022,
+				BC0000000000000000000023,
+				BC0000000000000000000024,
+				BC0000000000000000000025,
+				BC0000000000000000000026,
+				BC000000000000000000001D,
+				BC000000000000000000001F,
+			);
+			path = MatchTimeCalculator;
+			sourceTree = "<group>";
+		};
+		BC0000000000000000000021 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				BC0000000000000000000028,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		BC0000000000000000000022 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				BC000000000000000000002A,
+				BC000000000000000000002C,
+				BC000000000000000000002E,
+				BC0000000000000000000030,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		BC0000000000000000000023 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				BC0000000000000000000032,
+				BC0000000000000000000034,
+				BC0000000000000000000036,
+				BC0000000000000000000038,
+				BC000000000000000000003A,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		BC0000000000000000000024 /* Theme */ = {
+			isa = PBXGroup;
+			children = (
+				BC000000000000000000003C,
+				BC000000000000000000003E,
+				BC0000000000000000000040,
+			);
+			path = Theme;
+			sourceTree = "<group>";
+		};
+		BC0000000000000000000025 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				BC0000000000000000000042,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		BC0000000000000000000026 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				BC0000000000000000000044,
+				BC0000000000000000000046,
+				BC0000000000000000000048,
+				BC000000000000000000004A,
+				BC000000000000000000004C,
+				BC000000000000000000004E,
+				BC0000000000000000000050,
+				BC0000000000000000000052,
+				BC0000000000000000000054,
+				BC0000000000000000000056,
+				BC0000000000000000000027,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		BC0000000000000000000027 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				BC0000000000000000000058,
+				BC000000000000000000005A,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		BC000000000000000000001C /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				BC000000000000000000005C,
+			);
+			path = MatchTimeCalculator/Shared;
+			sourceTree = "<group>";
+		};
+		BC0000000000000000000010 /* MatchTimeCalculatorWidget */ = {
+			isa = PBXGroup;
+			children = (
+				BC000000000000000000005F,
+				BC0000000000000000000020,
+			);
+			path = MatchTimeCalculatorWidget;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		BC0000000000000000000006 /* MatchTimeCalculator */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BC0000000000000000000009 /* Build configuration list for PBXNativeTarget "MatchTimeCalculator" */;
+			buildPhases = (
+				BC000000000000000000000A /* Sources */,
+				BC000000000000000000000B /* Frameworks */,
+				BC000000000000000000000C /* Resources */,
+				BC000000000000000000000D /* Embed PlugIns */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				BC0000000000000000000007 /* PBXTargetDependency */,
+			);
+			name = MatchTimeCalculator;
+			productName = MatchTimeCalculator;
+			productReference = BC0000000000000000000005 /* MatchTimeCalculator.app */;
+			productType = "com.apple.product-type.application";
+		};
+		BC0000000000000000000012 /* MatchTimeCalculatorWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BC0000000000000000000013 /* Build configuration list for PBXNativeTarget "MatchTimeCalculatorWidget" */;
+			buildPhases = (
+				BC0000000000000000000014 /* Sources */,
+				BC0000000000000000000015 /* Frameworks */,
+				BC0000000000000000000016 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MatchTimeCalculatorWidget;
+			productName = MatchTimeCalculatorWidget;
+			productReference = BC0000000000000000000011 /* MatchTimeCalculatorWidget.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		BC0000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					BC0000000000000000000006 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					BC0000000000000000000012 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = BC0000000000000000000019 /* Build configuration list for PBXProject "MatchTimeCalculator" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = zh_CN;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				zh_CN,
+				Base,
+			);
+			mainGroup = BC0000000000000000000002;
+			productRefGroup = BC0000000000000000000003 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				BC0000000000000000000006 /* MatchTimeCalculator */,
+				BC0000000000000000000012 /* MatchTimeCalculatorWidget */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		BC000000000000000000000D /* Embed PlugIns */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				BC0000000000000000000061 /* MatchTimeCalculatorWidget.appex in Embed PlugIns */,
+			);
+			name = "Embed PlugIns";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXResourcesBuildPhase section */
+		BC000000000000000000000C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BC000000000000000000001E /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BC0000000000000000000016 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		BC000000000000000000000A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BC0000000000000000000029 /* MatchTimeCalculatorApp.swift in Sources */,
+				BC000000000000000000002B /* AppSettings.swift in Sources */,
+				BC000000000000000000002D /* MatchTemplate.swift in Sources */,
+				BC000000000000000000002F /* MatchRecord.swift in Sources */,
+				BC0000000000000000000031 /* ScoreEvent.swift in Sources */,
+				BC0000000000000000000033 /* MatchController.swift in Sources */,
+				BC0000000000000000000035 /* HapticService.swift in Sources */,
+				BC0000000000000000000037 /* LiveActivityService.swift in Sources */,
+				BC0000000000000000000039 /* NotificationService.swift in Sources */,
+				BC000000000000000000003B /* CSVExportService.swift in Sources */,
+				BC000000000000000000003D /* AppTheme.swift in Sources */,
+				BC000000000000000000003F /* ThemeManager.swift in Sources */,
+				BC0000000000000000000041 /* MotionManager.swift in Sources */,
+				BC0000000000000000000043 /* MatchViewModel.swift in Sources */,
+				BC0000000000000000000045 /* RootView.swift in Sources */,
+				BC0000000000000000000047 /* MainMatchView.swift in Sources */,
+				BC0000000000000000000049 /* TimerDashboardView.swift in Sources */,
+				BC000000000000000000004B /* ScoreboardView.swift in Sources */,
+				BC000000000000000000004D /* RoundSelectorView.swift in Sources */,
+				BC000000000000000000004F /* TimeInputPadView.swift in Sources */,
+				BC0000000000000000000051 /* TemplatePickerView.swift in Sources */,
+				BC0000000000000000000053 /* LargeDisplayView.swift in Sources */,
+				BC0000000000000000000055 /* HistoryView.swift in Sources */,
+				BC0000000000000000000057 /* SettingsView.swift in Sources */,
+				BC0000000000000000000059 /* VisualComponents.swift in Sources */,
+				BC000000000000000000005B /* ShareSheet.swift in Sources */,
+				BC000000000000000000005D /* MatchActivityAttributes.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BC0000000000000000000014 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BC000000000000000000005E /* MatchActivityAttributes.swift in Sources */,
+				BC0000000000000000000060 /* MatchTimeCalculatorWidget.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		BC0000000000000000000007 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = BC0000000000000000000012 /* MatchTimeCalculatorWidget */;
+			targetProxy = BC0000000000000000000008 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		BC000000000000000000001A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = ("DEBUG=1", "$(inherited)");
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		BC000000000000000000001B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		BC000000000000000000000E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = MatchTimeCalculator/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ziqi.MatchTimeCalculator;
+				PRODUCT_NAME = MatchTimeCalculator;
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		BC000000000000000000000F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = MatchTimeCalculator/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ziqi.MatchTimeCalculator;
+				PRODUCT_NAME = MatchTimeCalculator;
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		BC0000000000000000000017 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = MatchTimeCalculatorWidget/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ziqi.MatchTimeCalculator.LiveActivity;
+				PRODUCT_NAME = MatchTimeCalculatorWidget;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		BC0000000000000000000018 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = MatchTimeCalculatorWidget/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @executable_path/../../Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ziqi.MatchTimeCalculator.LiveActivity;
+				PRODUCT_NAME = MatchTimeCalculatorWidget;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		BC0000000000000000000019 /* Build configuration list for PBXProject "MatchTimeCalculator" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BC000000000000000000001A /* Debug */,
+				BC000000000000000000001B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		BC0000000000000000000009 /* Build configuration list for PBXNativeTarget "MatchTimeCalculator" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BC000000000000000000000E /* Debug */,
+				BC000000000000000000000F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		BC0000000000000000000013 /* Build configuration list for PBXNativeTarget "MatchTimeCalculatorWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BC0000000000000000000017 /* Debug */,
+				BC0000000000000000000018 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = BC0000000000000000000001 /* Project object */;
+}
